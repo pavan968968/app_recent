@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Import themes from subfolder -->
+    <style name="AppTheme" parent="Theme.AppForMl">
+        <!-- You can add app-specific customizations here -->
+    </style>
+
+    <!-- Or if you want to directly reference the theme -->
+    <style name="AppTheme.Direct" parent="Theme.AppForMl" />
+
+    <!-- Keep any existing styles you have -->
+</resources>
